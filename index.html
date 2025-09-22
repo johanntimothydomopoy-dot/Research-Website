@@ -1,0 +1,370 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Development of Natural Watercolor Powder from Dried Local Flowers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .flower-card {
+            transition: all 0.3s ease;
+        }
+        .flower-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #4f46e5;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-indigo-600">Natural Watercolor Research</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Home</a>
+                    <a href="#introduction" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Introduction</a>
+                    <a href="#problem" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Problem Statement</a>
+                    <a href="#literature" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Literature Review</a>
+                    <a href="#methodology" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Methodology</a>
+                    <a href="#team" class="nav-link text-gray-700 hover:text-indigo-600 px-3 py-2">Team</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center" data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Development of Natural Watercolor Powder from Dried Local Flowers</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    A Sustainable Alternative to Commercial Paints
+                </p>
+            </div>
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up" data-aos-delay="100">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flower-card">
+                    <img src="http://static.photos/yellow/320x240/1" alt="Sunflower Painting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800">Sunflower</h3>
+                        <p class="text-gray-600 mt-2">Yellow pigment in artwork</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flower-card">
+                    <img src="http://static.photos/green/320x240/2" alt="Malungay Painting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800">Malungay</h3>
+                        <p class="text-gray-600 mt-2">Green pigment in artwork</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flower-card">
+                    <img src="http://static.photos/blue/320x240/3" alt="Blue Ternate Painting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800">Blue Ternate</h3>
+                        <p class="text-gray-600 mt-2">Blue pigment in artwork</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flower-card">
+                    <img src="http://static.photos/red/320x240/4" alt="Santan Painting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800">Santan</h3>
+                        <p class="text-gray-600 mt-2">Red pigment in artwork</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="introduction" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Introduction & Rationale</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <p class="text-lg text-gray-600 mb-6">
+                    In recent years, there has been a growing awareness of the need for safe and friendly art materials. Commercial watercolor paints are widely used by students, teachers, hobbyists, and professional artists because they are convenient, easy to apply, and readily available.
+                </p>
+                <p class="text-lg text-gray-600 mb-6">
+                    However, these paints often contain synthetic pigments, chemical binders, and preservatives, which can pose health risks. Some of these chemicals can cause skin irritation, allergic reactions, or other health problems, especially for young students and individuals with sensitive skin.
+                </p>
+                <p class="text-lg text-gray-600">
+                    This study aims to develop a natural watercolor powder from dried local flowers as a sustainable alternative to commercial paints, addressing health concerns and environmental impact while maintaining artistic quality.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement Section -->
+    <section id="problem" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Statement of the Problem</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <p class="text-lg text-gray-600 mb-8">
+                    This study aims to determine the effectiveness of a natural watercolor paint derived from flower pigments in comparison to a standard commercial watercolor. The evaluation will focus on aspects such as color vibrancy, paint texture, solubility, and overall usability for artistic applications.
+                </p>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Research Questions:</h3>
+                    <ol class="list-decimal pl-6 space-y-3">
+                        <li class="text-gray-700">What is the quality of the natural watercolor in terms of color vibrancy, paint texture, and solubility?</li>
+                        <li class="text-gray-700">What is the best formulation to provide a natural watercolor paint using flower pigments?</li>
+                        <li class="text-gray-700">What is the difference between natural watercolor and a standard commercial watercolor?</li>
+                    </ol>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Flower Formulations:</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Flower</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Extract</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Gum Arabic</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Cornstarch</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Other Ingredients</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Sunflower</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">65%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">15% (Water, Alcohol, Vinegar)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Malungay</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">65%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">15% (Water, Alcohol, Vinegar)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Blue Ternate</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">65%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">15% (Water, Alcohol, Vinegar)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Santan</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">65%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10%</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">15% (Water, Alcohol, Vinegar)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Literature Review Section -->
+    <section id="literature" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Review of Related Literature</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Environmental Impact</h3>
+                    <p class="text-gray-700">
+                        The production and disposal of synthetic paints contribute to environmental pollution, including water and soil contamination, making their use less sustainable in the long run (Nair, Manu, and Azhoni 2021).
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Health Concerns</h3>
+                    <p class="text-gray-700">
+                        Commercial watercolor paints often contain synthetic pigments, chemical binders, and preservatives, which can pose health risks (Alegbe and Uthman, 2024). Some of these chemicals can cause skin irritation, allergic reactions, or other health problems, especially for young students and individuals with sensitive skin (O'Neill 2022).
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Sustainable Alternatives</h3>
+                    <p class="text-gray-700">
+                        There has been a growing awareness of the need for safe and friendly art materials (Kadam et al, 2024). The development of natural watercolor powder can provide multiple benefits including safety, cost-effectiveness, and environmental friendliness.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Methodology</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Research Design</h3>
+                    <p class="text-gray-700">
+                        This study focuses on the development of a safe and friendly natural watercolor powder using dried local flowers as the primary source of pigment. It aims to explore and utilize locally available, eco-friendly plant materials to formulate a sustainable alternative to commercial watercolor paints.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Materials</h3>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li class="text-gray-700">Dried local flowers (Sunflower, Malungay, Blue Ternate, Santan)</li>
+                        <li class="text-gray-700">Gum Arabic</li>
+                        <li class="text-gray-700">Cornstarch</li>
+                        <li class="text-gray-700">Water, Alcohol, Vinegar</li>
+                        <li class="text-gray-700">Drying and grinding equipment</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Evaluation Criteria</h3>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li class="text-gray-700">Color Vibrancy - How bright and bold the colors are when applied to paper</li>
+                        <li class="text-gray-700">Paint Texture - Observable tactility when applied to paper</li>
+                        <li class="text-gray-700">Solubility - Ability to activate when applied with a wet paintbrush</li>
+                        <li class="text-gray-700">Comparison with commercial watercolors</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Research Team</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-aos="fade-up">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Johann Domopoy</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Patrick Parungo</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Kiel Alfer Gonzales</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Jelaica Cuenca</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Hope Magallon</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-24 h-24 bg-indigo-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <i data-feather="user" class="text-indigo-600 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Meccaela Pacatang</h3>
+                    <p class="text-gray-600 mt-2">Researcher</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">About the Research</h3>
+                    <p class="text-gray-300">
+                        This study develops natural watercolor powder from dried local flowers as a sustainable alternative to commercial paints, addressing health and environmental concerns.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="#introduction" class="text-gray-300 hover:text-white">Introduction</a></li>
+                        <li><a href="#problem" class="text-gray-300 hover:text-white">Problem Statement</a></li>
+                        <li><a href="#literature" class="text-gray-300 hover:text-white">Literature Review</a></li>
+                        <li><a href="#methodology" class="text-gray-300 hover:text-white">Methodology</a></li>
+                        <li><a href="#team" class="text-gray-300 hover:text-white">Team</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact</h3>
+                    <p class="text-gray-300">
+                        For inquiries about this research project, please contact the research team.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Natural Watercolor Research. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-button').addEventListener('click', function() {
+            // Implement mobile menu functionality here
+            alert('Mobile menu would open here in a complete implementation');
+        });
+    </script>
+</body>
+</html>
